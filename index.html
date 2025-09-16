@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -280,4 +281,291 @@
     alt="academia"
     style="max-width: 400px;"> -->
 </body>
+=======
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FIT CLASS</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #000;
+            color: #fff;
+            font-family: Arial, sans-serif;
+        }
+        
+        .navbar {
+            background-color: #000 !important;
+        }
+        
+        .navbar-brand {
+            color: #ffcc00 !important;
+            font-weight: bold;
+            font-size: 1.8rem;
+        }
+        
+        .btn-warning {
+            background-color: #ffcc00;
+            border-color: #ffcc00;
+            color: #000;
+        }
+        
+        .btn-outline-warning {
+            border-color: #ffcc00;
+            color: #ffcc00;
+        }
+        
+        .btn-outline-warning:hover {
+            background-color: #ffcc00;
+            color: #000;
+        }
+        
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), #333;
+        }
+        
+        .card {
+            background-color: #222;
+            border: 1px solid #333;
+            color: #fff;
+        }
+        
+        .card-title {
+            color: #ffcc00;
+        }
+        
+        .carousel-item {
+            background-color: #222;
+            padding: 60px 20px;
+        }
+        
+        .carousel-control-prev-icon,
+        .carousel-control-next-icon {
+            background-color: #ffcc00;
+            border-radius: 50%;
+            padding: 20px;
+        }
+        
+        .carousel-indicators button {
+            background-color: #ffcc00 !important;
+        }
+        
+        footer {
+            background-color: #111;
+            border-top: 2px solid #ffcc00;
+        }
+        
+        .text-warning {
+            color: #ffcc00 !important;
+        }
+        
+        .dropdown-menu {
+            background-color: #333;
+        }
+        
+        .dropdown-item {
+            color: #fff;
+        }
+        
+        .dropdown-item:hover {
+            background-color: #ffcc00;
+            color: #000;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">FIT CLASS</a>
+            
+            <div class="dropdown">
+                <button class="btn btn-warning dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                    Menu
+                </button>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="#home">Home</a></li>
+                    <li><a class="dropdown-item" href="#servicos">Serviços</a></li>
+                    <li><a class="dropdown-item" href="#planos">Planos</a></li>
+                    <li><a class="dropdown-item" href="#contato">Contato</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero d-flex align-items-center justify-content-center text-center">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <img src="imagens/academia" class="img-fluid mb-4" alt="Academia">
+                    <h1 class="display-3 text-warning mb-4">FIT CLASS</h1>
+                    <p class="lead mb-4">Sua transformação começa aqui. Treine com os melhores!</p>
+                    <a href="#servicos" class="btn btn-warning btn-lg me-3">Conhecer Planos</a>
+                    <a href="#contato" class="btn btn-outline-warning btn-lg">Contato</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços -->
+    <section id="servicos" class="py-5">
+        <div class="container">
+            <h2 class="text-center text-warning mb-5">Nossos Serviços</h2>
+            
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 text-center">
+                        <div class="card-body">
+                            <h3 class="card-title">💪 Musculação</h3>
+                            <p class="card-text">Equipamentos modernos e acompanhamento profissional para seus treinos de força.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 text-center">
+                        <div class="card-body">
+                            <h3 class="card-title">🏃 Cardio</h3>
+                            <p class="card-text">Esteiras, bicicletas e equipamentos para melhorar seu condicionamento cardiovascular.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 text-center">
+                        <div class="card-body">
+                            <h3 class="card-title">🤸 Aulas Coletivas</h3>
+                            <p class="card-text">Zumba, Pilates, Yoga e muito mais com instrutores qualificados.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Group Buttons -->
+            <div class="row mt-5">
+                <div class="col-12 text-center">
+                    <div class="btn-group" role="group">
+                        <button type="button" class="btn btn-warning">Todos</button>
+                        <button type="button" class="btn btn-outline-warning">Musculação</button>
+                        <button type="button" class="btn btn-outline-warning">Cardio</button>
+                        <button type="button" class="btn btn-outline-warning">Aulas</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carousel de Planos -->
+    <section id="planos" class="py-5">
+        <div class="container">
+            <h2 class="text-center text-warning mb-5">Nossos Planos</h2>
+            
+            <div id="planosCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#planosCarousel" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#planosCarousel" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#planosCarousel" data-bs-slide-to="2"></button>
+                </div>
+                
+                <div class="carousel-inner">
+                    <div class="carousel-item active text-center">
+                        <h3 class="text-warning">Plano Básico</h3>
+                        <p>Acesso à musculação e área de cardio</p>
+                        <h4 class="text-warning">R$ 79,90/mês</h4>
+                        <button class="btn btn-warning mt-3">Escolher Plano</button>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <h3 class="text-warning">Plano Premium</h3>
+                        <p>Acesso completo + Aulas coletivas + Personal Trainer</p>
+                        <h4 class="text-warning">R$ 129,90/mês</h4>
+                        <button class="btn btn-warning mt-3">Escolher Plano</button>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <h3 class="text-warning">Plano VIP</h3>
+                        <p>Todos os benefícios + Nutricionista + Massagem</p>
+                        <h4 class="text-warning">R$ 199,90/mês</h4>
+                        <button class="btn btn-warning mt-3">Escolher Plano</button>
+                    </div>
+                </div>
+                
+                <button class="carousel-control-prev" type="button" data-bs-target="#planosCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#planosCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="py-5">
+        <div class="container">
+            <h2 class="text-center text-warning mb-5">Entre em Contato</h2>
+            
+            <div class="row g-4">
+                <div class="col-md-3 col-sm-6">
+                    <div class="card text-center">
+                        <div class="card-body">
+                            <h5 class="card-title">📍 Endereço</h5>
+                            <p class="card-text">Rua das Américas, 1889<br>Centro - Votuporanga/SP</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="card text-center">
+                        <div class="card-body">
+                            <h5 class="card-title">📞 Telefone</h5>
+                            <p class="card-text">(17) 99140-8891</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="card text-center">
+                        <div class="card-body">
+                            <h5 class="card-title">📧 Email</h5>
+                            <p class="card-text">academia@fitclass.com.br</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="card text-center">
+                        <div class="card-body">
+                            <h5 class="card-title">⏰ Horário</h5>
+                            <p class="card-text">Seg-Sex: 6h às 22h<br>Sáb-Dom: 8h às 18h</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-4 text-center">
+        <div class="container">
+            <p>Desenvolvido com 💛 para sua saúde e bem-estar</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        document.querySelectorAll('.btn-group .btn').forEach(button => {
+            button.addEventListener('click', function() {
+
+                document.querySelectorAll('.btn-group .btn').forEach(btn => {
+                    btn.classList.remove('btn-warning');
+                    btn.classList.add('btn-outline-warning');
+                });
+                
+                this.classList.remove('btn-outline-warning');
+                this.classList.add('btn-warning');
+            });
+        });
+    </script>
+    <img src="imagens/Academia2" 
+    class="img-fluid d-block mx-auto mt-4" 
+    alt="academia"
+    style="max-width: 400px;">
+</body>
+>>>>>>> 6e4a0c16af539b4f53d7560eae285bf06f6160a8
 </html>
